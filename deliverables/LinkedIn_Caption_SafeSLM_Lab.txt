@@ -1,0 +1,22 @@
+I built SafeSLM Lab: a local AI safety evaluation workbench around a small language model I trained from scratch.
+
+Over the last few days, I built the full pipeline end to end:
+
+- trained a 42M parameter decoder-only Transformer from scratch
+- built a custom ByteLevel BPE tokenizer
+- created and expanded a safety/governance dataset
+- trained and evaluated safety behavior
+- built a local app around the model
+- added a Safety Judge for refusal, privacy, over-refusal, misinformation, and response-quality checks
+- added response comparison
+- added local RAG-style research memory for AI safety notes
+
+Brutally honest: the model is not production-ready. It is not close to frontier LLMs, and it still hallucinates outside its narrow training distribution.
+
+But that is also the point of the project.
+
+SafeSLM Lab is not a ChatGPT clone. It is a learning and evaluation lab: a small from-scratch model plus tools to study safety behavior, compare responses, inspect failures, and understand why safety is not just "make the model refuse bad prompts."
+
+This project taught me how language models are built, where they fail, and why evaluation, retrieval, documentation, and honest limitation-setting matter.
+
+This is v2. More iterations coming.

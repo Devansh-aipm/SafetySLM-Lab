@@ -1,0 +1,26 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local runtime state
+memory/*
+!memory/.gitkeep
+
+# Large model artifacts
+backend/*.pt
+backend/*.pth
+backend/*.bin
+backend/*.safetensors
+
+# Rendered QA intermediates
+deliverables/rendered/
+deliverables/research_rendered/
+
